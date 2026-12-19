@@ -2,5 +2,5 @@
 __pycache__/
 *.pyc
 .DS_Store
-printf "datasets/\n*.zip\n" >> .gitignore
-cat .gitignore
+datasets/
+*.zip
